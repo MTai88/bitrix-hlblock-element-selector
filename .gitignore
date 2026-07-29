@@ -1,0 +1,25 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Composer / npm
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+yarn.lock
+
+# Bitrix runtime leftovers (не должны попадать в репозиторий модуля)
+/bitrix/
+/upload/
+/local/
+!/local/modules/
+!/local/modules/hlblock.element.selector/
